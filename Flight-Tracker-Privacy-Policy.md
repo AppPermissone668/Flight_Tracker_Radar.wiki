@@ -63,20 +63,20 @@ Third-Party Services. We may collect information about you from third-party ser
 Cookies, or such other technologies may include: "Pixel tags" which are tiny images that can be placed on a Web page or in our electronic communications to you in order to help us measure the effectiveness of our content by, for example, counting the number of individuals who visit us online or verifying whether you've opened one of our emails or seen one of our Web pages. "HTML5" may be used to store information on your computer or device about your website usage activities and to help determine how our Services are being used by our visitors, how the services can be improved and to customize our Services for our users.
 Other Sources. We may collect information about you from other publicly available sources.
 
-### **HOW WE USE YOUR INFORMATION **
+### HOW WE USE YOUR INFORMATION
 
 This Information is generally used for the following purposes:
-l For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
-l For tracking and responding to quality and safety matters
-l For marketing
-l To provide you with a secure experience and to take measures to protect our website and mobile applications from cyber risks
-l To uncover insights about your use of our website and mobile applications in order to improve our Services and features, including developing new products and features
-l To facilitate your access to our website or mobile application
-l To customize our Services for you
-l To debugging/repair
-l To help us better understand our current and potential customers so that we may market our Services accordingly
-l Events and usage data are captured for our internal business analytics in order to understand how our users interact with our mobile applications and use our services. For example, we may capture when a user visits a screen, taps a button, permits notifications, upgrades, or otherwise interacts with the app
-l Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
+* l For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
+* l For tracking and responding to quality and safety matters
+* l For marketing
+* l To provide you with a secure experience and to take measures to protect our website and mobile applications from cyber risks
+* l To uncover insights about your use of our website and mobile applications in order to improve our Services and features, including developing new products and features
+* l To facilitate your access to our website or mobile application
+* l To customize our Services for you
+* l To debugging/repair
+* l To help us better understand our current and potential customers so that we may market our Services accordingly
+* l Events and usage data are captured for our internal business analytics in order to understand how our users interact with our mobile applications and use our services. For example, we may capture when a user visits a screen, taps a button, permits notifications, upgrades, or otherwise interacts with the app
+* l Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
 
 ### **HOW WE SHARE YOUR INFORMATION**
 
